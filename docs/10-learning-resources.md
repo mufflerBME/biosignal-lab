@@ -21,11 +21,13 @@
 ### MAX30102
 
 - Analog Devices 产品页: https://www.analog.com/en/products/max30102.html
+- MAX30102 datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX30102.pdf
 
 重点阅读：
 
 - I2C interface。
 - FIFO operation。
+- SpO2 mode。
 - LED pulse amplitude。
 - Sample rate。
 - ADC range。
@@ -46,6 +48,19 @@
 - DMA 与阻塞式读取的差异。
 - VS Code 断点调试。
 
+## 上位机
+
+- pySerial: https://pyserial.readthedocs.io/
+- pyqtgraph: https://pyqtgraph.readthedocs.io/
+
+重点掌握：
+
+- 串口打开、读取、关闭。
+- 文本协议解析。
+- 实时绘图刷新率。
+- 固定长度数据缓存。
+- CSV 保存和回放。
+
 ## 立创EDA
 
 - EasyEDA Pro 文档: https://prodocs.easyeda.com/
@@ -61,19 +76,27 @@
 
 ## 生理信号与算法关键词
 
-建议学生用以下关键词检索教材、论文和综述：
+主线关键词：
 
 - ECG R peak detection。
+- PPG peak detection。
+- Pulse oximetry。
+- SpO2 ratio of ratios。
+- Red and infrared PPG。
+- Motion artifact in PPG。
+- Biomedical signal filtering。
+
+进阶关键词：
+
 - PPG foot point detection。
 - Pulse arrival time。
 - Pulse transit time。
 - Cuffless blood pressure estimation。
-- Motion artifact in PPG。
-- Biomedical signal filtering。
+- Individual calibration。
 
 阅读时重点判断：
 
-- 研究是否用于临床测量，还是只做趋势估计。
+- 研究是否用于临床测量，还是只做教学估计或趋势分析。
 - 是否需要个体标定。
 - 数据集采集条件是否与本项目相似。
 - 算法是否适合在 STM32 上实时运行。

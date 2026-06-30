@@ -11,6 +11,12 @@
 推荐 CSV 字段：
 
 ```text
-t_ms,ecg,ppg_ir,ppg_red,hr,pr,pat_ms,bp_trend,quality
+t_ms,ecg,ppg_ir,ppg_red,hr,pr,spo2,rr_ms,quality,status
+```
+
+进阶血压估计任务可以额外增加：
+
+```text
+pat_ms,reference_sbp,reference_dbp,bp_trend
 ```
 

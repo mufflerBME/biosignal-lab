@@ -7,14 +7,29 @@
 初期推荐使用文本协议，方便串口调试：
 
 ```text
-ECGPPG,t_ms,ecg_raw,ppg_ir,ppg_red,hr,pr,pat_ms,bp_trend,quality
+ECGPPG,t_ms,ecg_raw,ppg_ir,ppg_red,hr,pr,spo2,rr_ms,quality,status
 ```
 
 示例：
 
 ```text
-ECGPPG,123456,10234,532100,420880,72,73,245,STABLE,86
+ECGPPG,123456,10234,532100,420880,72,73,98,833,86,OK
 ```
+
+字段说明：
+
+| 字段 | 单位 | 说明 |
+| --- | --- | --- |
+| `t_ms` | ms | 统一时间戳 |
+| `ecg_raw` | raw | ECG 原始值或滤波值 |
+| `ppg_ir` | raw | 红外 PPG |
+| `ppg_red` | raw | 红光 PPG |
+| `hr` | bpm | ECG 心率 |
+| `pr` | bpm | PPG 脉搏率 |
+| `spo2` | % | 血氧估计值，无效时可输出 0 或 -1 |
+| `rr_ms` | ms | RR 间期 |
+| `quality` | 0-100 | 综合信号质量 |
+| `status` | - | OK、NO_FINGER、LEAD_OFF、SPO2_INVALID 等 |
 
 优点：
 
@@ -41,9 +56,10 @@ ppg_ir  : uint32
 ppg_red : uint32
 hr      : uint16
 pr      : uint16
-pat_ms  : int16
-trend   : uint8
+spo2    : uint8
+rr_ms   : uint16
 quality : uint8
+status  : uint8
 crc     : uint8
 ```
 

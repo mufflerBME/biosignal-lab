@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Create a GitHub-ready teaching repository for the ECG + PPG concentrated training project.
+**Goal:** Create a GitHub-ready teaching repository for the ECG + PPG + SpO2 concentrated training project.
 
 **Architecture:** The repository is documentation-first. Tutorials live in `docs/`, lab tasks in `labs/`, and implementation areas contain architecture guidance rather than completed student code.
 
@@ -25,8 +25,8 @@
 - Create: `docs/00-safety-and-ethics.md`
 - Create: `docs/01-system-overview.md`
 - Create: `docs/02-ecg-ads1292r-principle.md`
-- Create: `docs/03-ppg-max30102-principle.md`
-- Create: `docs/04-bp-trend-from-ecg-ppg.md`
+- Create: `docs/03-ppg-spo2-max30102-principle.md`
+- Create: `docs/04-advanced-bp-estimation.md`
 - Create: `docs/05-cubemx-vscode-hal.md`
 - Create: `docs/06-prototype-wiring.md`
 - Create: `docs/07-data-protocol.md`
@@ -47,6 +47,7 @@
 - Create: `labs/lab07-pc-viewer/README.md`
 - Create: `labs/lab08-pcb-design/README.md`
 - Create: `labs/lab09-data-replay/README.md`
+- Create: `labs/lab10-advanced-bp-estimation/README.md`
 
 - [x] Write each lab as goals, student tasks and acceptance criteria.
 
