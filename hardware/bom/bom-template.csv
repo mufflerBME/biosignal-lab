@@ -1,0 +1,8 @@
+Item,Designator,Part,Package,Quantity,Note
+1,J1,STM32 board connector,Pin header,1,Match selected development board
+2,J2,ADS1292R module connector,Pin header,1,Check module pinout
+3,J3,MAX30102 module connector,Pin header,1,I2C and power
+4,J4,OLED connector,Pin header,1,I2C OLED
+5,J5,ECG electrode connector,Terminal or header,1,Add safety note
+6,TP1-TPn,Test points,Test pad,n,Power and key signals
+

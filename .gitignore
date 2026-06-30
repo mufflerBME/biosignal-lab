@@ -1,0 +1,35 @@
+# Build outputs
+build/
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.d
+
+# STM32CubeIDE / VS Code local files
+.vscode/
+.settings/
+.project
+.cproject
+*.launch
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data generated during experiments
+data/raw/
+data/processed/
+*.csv
+*.log
+!hardware/bom/*.csv
+
+# OS
+Thumbs.db
+.DS_Store
