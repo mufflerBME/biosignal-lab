@@ -14,8 +14,8 @@
 
 **Files:**
 - Modify: `README.md`
-- Modify: `docs/01-system-overview.md`
-- Modify: `docs/08-assessment.md`
+- Modify: `docs/03-system-overview.md`
+- Modify: `docs/09-assessment.md`
 
 - [x] Make SpO2 a core output.
 - [x] Move blood pressure estimation to advanced tasks.
@@ -24,9 +24,9 @@
 ### Task 2: PPG and SpO2 Tutorial
 
 **Files:**
-- Create: `docs/03-ppg-spo2-max30102-principle.md`
-- Create: `docs/12-step-by-step-implementation.md`
-- Create: `docs/13-technical-research-report.md`
+- Create: `docs/02-ppg-spo2-max30102-principle.md`
+- Create: `docs/08-step-by-step-implementation.md`
+- Create: `docs/14-technical-research-report.md`
 
 - [x] Explain red/IR PPG, AC/DC and ratio-of-ratios.
 - [x] Add beginner-friendly implementation sequence.

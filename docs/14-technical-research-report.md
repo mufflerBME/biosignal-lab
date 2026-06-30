@@ -1,4 +1,4 @@
-# 13 技术实现研究报告
+# 14 技术实现研究报告
 
 *生成日期：2026-06-30。用途：为本实训教材提供技术依据和实现取舍。*
 
@@ -75,4 +75,3 @@ ST 官方提供 STM32CubeMX 用于图形化配置 MCU 外设并生成初始化�
 - pySerial 文档：https://pyserial.readthedocs.io/
 - pyqtgraph 文档：https://pyqtgraph.readthedocs.io/
 - EasyEDA Pro 文档：https://prodocs.easyeda.com/
-

@@ -1,4 +1,4 @@
-# 01 系统总体设计
+# 03 系统总体设计
 
 ## 系统功能
 
@@ -11,7 +11,7 @@
 - OLED 本地显示。
 - 上位机实时波形显示、参数显示和 CSV 保存。
 
-血压估计不属于主线功能。它只作为进阶研究任务，放在 `docs/04-advanced-bp-estimation.md` 和 `labs/lab10-advanced-bp-estimation/` 中。
+血压估计不属于主线功能。它只作为进阶研究任务，放在 `docs/13-advanced-bp-estimation.md` 和 `labs/lab10-advanced-bp-estimation/` 中。
 
 ## 系统框图
 
@@ -66,4 +66,3 @@ STM32 端建议分为：
 - 实时绘图。
 - CSV 保存。
 - 错误提示和调试日志。
-

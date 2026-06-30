@@ -22,15 +22,15 @@
 ### Task 2: Core Tutorials
 
 **Files:**
-- Create: `docs/00-safety-and-ethics.md`
-- Create: `docs/01-system-overview.md`
-- Create: `docs/02-ecg-ads1292r-principle.md`
-- Create: `docs/03-ppg-spo2-max30102-principle.md`
-- Create: `docs/04-advanced-bp-estimation.md`
+- Create: `docs/01-ecg-ads1292r-principle.md`
+- Create: `docs/02-ppg-spo2-max30102-principle.md`
+- Create: `docs/03-system-overview.md`
+- Create: `docs/04-safety-and-ethics.md`
+- Create: `docs/13-advanced-bp-estimation.md`
 - Create: `docs/05-cubemx-vscode-hal.md`
 - Create: `docs/06-prototype-wiring.md`
 - Create: `docs/07-data-protocol.md`
-- Create: `docs/08-assessment.md`
+- Create: `docs/09-assessment.md`
 
 - [x] Write safety, system overview, measurement principle, toolchain, wiring, data protocol and assessment tutorials.
 
@@ -73,4 +73,3 @@
 - Create: `reports/final-report-template.md`
 
 - [x] Define final submission requirements, data format and report template.
-

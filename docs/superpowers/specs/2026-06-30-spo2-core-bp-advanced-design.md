@@ -9,8 +9,8 @@
 - MAX30102 主线功能从“PPG/脉搏率”扩展为“红光 PPG、红外 PPG、PR、SpO2 和信号质量”。
 - 血压估计从主线功能移到 `lab10` 进阶研究任务。
 - 主线验收强调 ECG、PPG、SpO2、OLED、上位机和立创EDA。
-- 新增 `docs/12-step-by-step-implementation.md`，提供从 HAL 最小工程到双传感器同步的上手路线。
-- 新增 `docs/13-technical-research-report.md`，记录各环节技术依据和工程取舍。
+- 新增 `docs/08-step-by-step-implementation.md`，提供从 HAL 最小工程到双传感器同步的上手路线。
+- 新增 `docs/14-technical-research-report.md`，记录各环节技术依据和工程取舍。
 
 ## 验收变化
 
@@ -27,4 +27,3 @@
 - 血压趋势分析。
 - SpO2 标定和抗干扰优化。
 - 数据保存、回放和算法失败案例分析。
-

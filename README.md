@@ -1,6 +1,10 @@
-# ECG + PPG + SpO2 生理信号探测系统集中实训
+# ecg-ppg-spo2-training
+
+ECG + PPG + SpO2 Biomedical Signal Training Project
 
 本仓库用于生物医学工程专业本科生集中实训。项目使用 STM32、ADS1292R 和 MAX30102 构建 ECG、PPG 与 SpO2 采集原型系统，完成 OLED 显示、上位机显示、主要生理参数计算和工程化文档整理。
+
+推荐 GitHub 仓库名：`ecg-ppg-spo2-training`。
 
 本项目是教学与工程训练原型，不是医疗器械。SpO2 结果用于课程实验和算法学习，不用于医学判断。血压估计只作为进阶研究任务，不作为主线验收要求。
 
@@ -59,22 +63,30 @@
 └── reports/       # 报告模板
 ```
 
-## 推荐阅读顺序
+## 推荐学习顺序
 
-1. `docs/00-safety-and-ethics.md`
-2. `docs/01-system-overview.md`
-3. `docs/02-ecg-ads1292r-principle.md`
-4. `docs/03-ppg-spo2-max30102-principle.md`
-5. `docs/04-advanced-bp-estimation.md`
-6. `docs/05-cubemx-vscode-hal.md`
-7. `docs/06-prototype-wiring.md`
-8. `docs/07-data-protocol.md`
-9. `docs/12-step-by-step-implementation.md`
-10. `docs/13-technical-research-report.md`
-11. `labs/README.md`
-12. `firmware/README.md`
-13. `pc_software/README.md`
-14. `hardware/README.md`
+讲义顺序按学生实际学习路径组织：先理解测量原理，再理解系统结构，然后沿工程实现路径逐步完成工具链、单模块调试、同步采集、显示、工程化和进阶研究。
+
+1. `docs/01-ecg-ads1292r-principle.md`
+2. `docs/02-ppg-spo2-max30102-principle.md`
+3. `docs/03-system-overview.md`
+4. `docs/04-safety-and-ethics.md`
+5. `docs/05-cubemx-vscode-hal.md`
+6. `docs/06-prototype-wiring.md`
+7. `docs/07-data-protocol.md`
+8. `docs/08-step-by-step-implementation.md`
+9. `docs/09-assessment.md`
+10. `docs/10-github-workflow.md`
+11. `docs/11-learning-resources.md`
+12. `docs/12-troubleshooting.md`
+13. `docs/13-advanced-bp-estimation.md`
+14. `docs/14-technical-research-report.md`
+15. `labs/README.md`
+16. `firmware/README.md`
+17. `pc_software/README.md`
+18. `hardware/README.md`
+
+也可以直接打开 `docs/README.md` 查看讲义目录。
 
 ## 关键参考资料
 
@@ -86,4 +98,3 @@
 - STM32CubeCLT: https://www.st.com/en/development-tools/stm32cubeclt.html
 - STM32 VS Code Extension: https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32-vscode-extension
 - EasyEDA Pro / 立创EDA专业版文档: https://prodocs.easyeda.com/
-
