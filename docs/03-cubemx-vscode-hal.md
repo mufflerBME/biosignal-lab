@@ -1,4 +1,4 @@
-# 05 STM32CubeMX + VS Code + HAL 入门
+# 03 STM32CubeMX + VS Code + HAL 入门
 
 本项目要求学生使用 STM32CubeMX 生成 HAL 工程，并在 VS Code 中编写、构建和调试。学生已经学习过标准库开发，因此本节重点说明迁移思路。
 
@@ -57,4 +57,3 @@
 - SPI 读数异常：检查 CPOL、CPHA、片选时序和 ADS1292R 启动流程。
 - DRDY 中断不进：检查 GPIO 模式、NVIC 和触发沿。
 - 串口乱码：检查波特率和时钟配置。
-

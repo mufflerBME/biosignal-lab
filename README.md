@@ -65,26 +65,29 @@ ECG + PPG + SpO2 Biomedical Signal Training Project
 
 ## 推荐学习顺序
 
-讲义顺序按学生实际学习路径组织：先理解测量原理，再理解系统结构，然后沿工程实现路径逐步完成工具链、单模块调试、同步采集、显示、工程化和进阶研究。
+讲义顺序按学生实际做项目的习惯组织：先知道最终要做一个什么系统，再看完整实现路线；然后先调通 PPG/SpO2，再调通 ECG；随后用插线方式组成 Demo 系统，完成上位机显示、PCB 设计、系统联调和进阶任务。
 
-1. `docs/01-ecg-ads1292r-principle.md`
-2. `docs/02-ppg-spo2-max30102-principle.md`
-3. `docs/03-system-overview.md`
-4. `docs/04-safety-and-ethics.md`
-5. `docs/05-cubemx-vscode-hal.md`
-6. `docs/06-prototype-wiring.md`
-7. `docs/07-data-protocol.md`
-8. `docs/08-step-by-step-implementation.md`
-9. `docs/09-assessment.md`
-10. `docs/10-github-workflow.md`
-11. `docs/11-learning-resources.md`
-12. `docs/12-troubleshooting.md`
-13. `docs/13-advanced-bp-estimation.md`
-14. `docs/14-technical-research-report.md`
-15. `labs/README.md`
-16. `firmware/README.md`
-17. `pc_software/README.md`
-18. `hardware/README.md`
+1. `docs/01-system-overview.md`
+2. `docs/02-implementation-roadmap.md`
+3. `docs/03-cubemx-vscode-hal.md`
+4. `docs/04-ppg-spo2-max30102-principle.md`
+5. `docs/05-max30102-bringup.md`
+6. `docs/06-ecg-ads1292r-principle.md`
+7. `docs/07-ads1292r-bringup.md`
+8. `docs/08-demo-wiring-and-integration.md`
+9. `docs/09-data-protocol-and-pc-viewer.md`
+10. `docs/10-pcb-design.md`
+11. `docs/11-safety-and-ethics.md`
+12. `docs/12-assessment.md`
+13. `docs/13-github-workflow.md`
+14. `docs/14-learning-resources.md`
+15. `docs/15-troubleshooting.md`
+16. `docs/16-advanced-bp-estimation.md`
+17. `docs/17-technical-research-report.md`
+18. `labs/README.md`
+19. `firmware/README.md`
+20. `pc_software/README.md`
+21. `hardware/README.md`
 
 也可以直接打开 `docs/README.md` 查看讲义目录。
 

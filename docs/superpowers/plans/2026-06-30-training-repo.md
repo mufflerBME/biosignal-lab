@@ -22,17 +22,20 @@
 ### Task 2: Core Tutorials
 
 **Files:**
-- Create: `docs/01-ecg-ads1292r-principle.md`
-- Create: `docs/02-ppg-spo2-max30102-principle.md`
-- Create: `docs/03-system-overview.md`
-- Create: `docs/04-safety-and-ethics.md`
-- Create: `docs/13-advanced-bp-estimation.md`
-- Create: `docs/05-cubemx-vscode-hal.md`
-- Create: `docs/06-prototype-wiring.md`
-- Create: `docs/07-data-protocol.md`
-- Create: `docs/09-assessment.md`
+- Create: `docs/01-system-overview.md`
+- Create: `docs/02-implementation-roadmap.md`
+- Create: `docs/03-cubemx-vscode-hal.md`
+- Create: `docs/04-ppg-spo2-max30102-principle.md`
+- Create: `docs/05-max30102-bringup.md`
+- Create: `docs/06-ecg-ads1292r-principle.md`
+- Create: `docs/07-ads1292r-bringup.md`
+- Create: `docs/08-demo-wiring-and-integration.md`
+- Create: `docs/09-data-protocol-and-pc-viewer.md`
+- Create: `docs/10-pcb-design.md`
+- Create: `docs/11-safety-and-ethics.md`
+- Create: `docs/12-assessment.md`
 
-- [x] Write safety, system overview, measurement principle, toolchain, wiring, data protocol and assessment tutorials.
+- [x] Write tutorials in student implementation order.
 
 ### Task 3: Lab Tasks
 
@@ -65,11 +68,3 @@
 
 - [x] Provide architecture and interface guidance without full student solution code.
 
-### Task 5: Deliverables and Templates
-
-**Files:**
-- Create: `assignments/final-deliverables.md`
-- Create: `data/README.md`
-- Create: `reports/final-report-template.md`
-
-- [x] Define final submission requirements, data format and report template.

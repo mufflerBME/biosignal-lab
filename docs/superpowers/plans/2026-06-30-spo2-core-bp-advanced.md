@@ -14,8 +14,8 @@
 
 **Files:**
 - Modify: `README.md`
-- Modify: `docs/03-system-overview.md`
-- Modify: `docs/09-assessment.md`
+- Modify: `docs/01-system-overview.md`
+- Modify: `docs/12-assessment.md`
 
 - [x] Make SpO2 a core output.
 - [x] Move blood pressure estimation to advanced tasks.
@@ -24,9 +24,9 @@
 ### Task 2: PPG and SpO2 Tutorial
 
 **Files:**
-- Create: `docs/02-ppg-spo2-max30102-principle.md`
-- Create: `docs/08-step-by-step-implementation.md`
-- Create: `docs/14-technical-research-report.md`
+- Create: `docs/04-ppg-spo2-max30102-principle.md`
+- Create: `docs/05-max30102-bringup.md`
+- Create: `docs/17-technical-research-report.md`
 
 - [x] Explain red/IR PPG, AC/DC and ratio-of-ratios.
 - [x] Add beginner-friendly implementation sequence.
@@ -47,3 +47,4 @@
 - [x] Add SpO2 tasks to MAX30102 and signal-processing labs.
 - [x] Add advanced BP estimation lab.
 - [x] Update firmware and PC viewer architecture.
+

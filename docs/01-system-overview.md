@@ -1,4 +1,4 @@
-# 03 系统总体设计
+# 01 系统总体设计：最终要做什么
 
 ## 系统功能
 
@@ -11,7 +11,7 @@
 - OLED 本地显示。
 - 上位机实时波形显示、参数显示和 CSV 保存。
 
-血压估计不属于主线功能。它只作为进阶研究任务，放在 `docs/13-advanced-bp-estimation.md` 和 `labs/lab10-advanced-bp-estimation/` 中。
+血压估计不属于主线功能。它只作为进阶研究任务，放在 `docs/16-advanced-bp-estimation.md` 和 `labs/lab10-advanced-bp-estimation/` 中。
 
 ## 系统框图
 
