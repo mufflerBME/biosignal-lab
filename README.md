@@ -1,10 +1,10 @@
-# ecg-ppg-spo2-training
+# biosignal-lab
 
-ECG + PPG + SpO2 Biomedical Signal Training Project
+ECG + PPG + SpO2 Biomedical Signal Training Lab
 
 本仓库用于生物医学工程专业本科生集中实训。项目使用 STM32、ADS1292R 和 MAX30102 构建 ECG、PPG 与 SpO2 采集原型系统，完成 OLED 显示、上位机显示、主要生理参数计算和工程化文档整理。
 
-推荐 GitHub 仓库名：`ecg-ppg-spo2-training`。
+推荐 GitHub 仓库名：`biosignal-lab`。
 
 本项目是教学与工程训练原型，不是医疗器械。SpO2 结果用于课程实验和算法学习，不用于医学判断。血压估计只作为进阶研究任务，不作为主线验收要求。
 
